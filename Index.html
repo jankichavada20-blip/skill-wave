@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Skill Wave Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">
+    <!-- yahan apna logo.png rakh sakte ho -->
+    <span class="logo-text">SKILL WAVE ACADEMY</span>
+  </div>
+  <button class="menu-btn" id="menuBtn">&#9776;</button>
+</header>
+<section id="login" class="login-section">
+  <h2>Student Login</h2>
+  <form id="loginForm">
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Password</label>
+    <input type="password" id="password" required>
+
+    <button type="submit" class="btn">Login</button>
+  </form>
+  <p class="login-msg" id="loginMsg"></p>
+</section>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <span>SKILL WAVE ACADEMY</span>
+    <button id="closeSidebar">&times;</button>
+  </div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li class="row"><span>Packages</span><button class="plus">+</button></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#webinar">Webinar Link</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+  <a href="#dashboard" class="dash-btn">Dashboard &raquo;&raquo;</a>
+</nav>
+
+<div class="overlay" id="overlay"></div>
+
+<main id="home">
+  <section class="hero">
+    <h1>Welcome to Skill Wave Academy</h1>
+    <p>Learn reels, finance, creator and tech skills in one place.</p>
+  </section>
+
+  <section class="footer-section">
+    <div class="column">
+      <h2>Useful Links</h2>
+      <ul>
+        <li><a href="#home">&raquo; Home</a></li>
+        <li><a href="#about">&raquo; About Us</a></li>
+        <li><a href="#packages">&raquo; Our Packages</a></li>
+        <li><a href="#contact">&raquo; Contact us</a></li>
+      </ul>
+    </div>
+    <div class="column" id="courses">
+      <h2>Our Courses</h2>
+      <ul>
+        <li>&raquo; Reels Wave</li>
+        <li>&raquo; Finance Wave</li>
+        <li>&raquo; Creator Wave</li>
+        <li>&raquo; Tech Wave</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="dashboard" class="dashboard">
+    <div class="profile-header">
+      <!-- user image -->
+      <div class="avatar-circle">N</div>
+      <h2>Complete Your Profile</h2>
+      <div class="progress">
+        <div class="bar">100%</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Personal Details</h3>
+      <p><strong>ID No. :</strong> SWA19839</p>
+      <p><strong>Name :</strong> Your Name</p>
+      <p><strong>Email :</strong> yourmail@example.com</p>
+      <p><strong>Phone :</strong> 9999999999</p>
+      <p><strong>State :</strong> Delhi</p>
+      <p><strong>Current Plan :</strong> Finance Wave</p>
+      <p><strong>Joining Date :</strong> 2025‑04‑05 03:40 PM</p>
+      <p><strong>Activate Date :</strong> 2025‑04‑05 08:27 PM</p>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
